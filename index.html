@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Utama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h3>Selamat Datang di Website Nur Rizqi FP 056</h3>
+    </div>
+    
+    <p>Silakan navigasi ke halaman lain menggunakan menu di bawah ini:</p>
+    
+    <div class="btn-container">
+        <button><a href="biodata.html">Biodata</a></button>
+        <button><a href="about.html">Tentang Saya</a></button>
+        <button><a href="hobby.html">Hobi</a></button>
+    </div>
+
+    <form onsubmit="return submitMain();">
+        <fieldset>
+            <legend>Kontak Singkat</legend>
+            <p>
+                <label for="nama-main">Nama:</label><br>
+                <input type="text" id="nama-main" name="nama-main" required>
+            </p>
+            <p>
+                <label for="email-main">Email:</label><br>
+                <input type="email" id="email-main" name="email-main" required>
+            </p>
+            <p>
+                <label for="pesan-main">Pesan:</label><br>
+                <textarea id="pesan-main" name="pesan-main" rows="4" required></textarea>
+            </p>
+            <input type="submit" value="Kirim Kontak">
+        </fieldset>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

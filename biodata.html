@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="btn-container">
+        <button><a href="index.html">Kembali ke Home</a></button>
+    </div>
+
+    <form onsubmit="return submitBiodata();">
+        <fieldset>
+            <legend>Isi Biodata Anda</legend>
+            <p>
+                <label for="nama">Nama Lengkap:</label><br>
+                <input type="text" id="nama" name="nama" required>
+            </p>
+            <p>
+                <label for="alamat">Alamat:</label><br>
+                <input type="text" id="alamat" name="alamat" required>
+            </p>
+            <p>
+                Jenis Kelamin:<br>
+                <input type="radio" id="pria" name="jk" value="Laki-laki" required>
+                <label for="pria">Laki-laki</label>
+                <input type="radio" id="wanita" name="jk" value="Perempuan">
+                <label for="wanita">Perempuan</label>
+            </p>
+            <input type="submit" value="Simpan Biodata">
+        </fieldset>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

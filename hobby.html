@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Hobi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="btn-container">
+        <button><a href="index.html">Kembali ke Home</a></button>
+    </div>
+
+    <form onsubmit="return submitHobby();">
+        <fieldset>
+            <legend>Pilih Hobi Anda</legend>
+            <p>Apa saja kegiatan yang Anda sukai? (Bisa pilih lebih dari satu)</p>
+            
+            <input type="checkbox" id="hobi1" name="hobi" value="Membaca Buku">
+            <label for="hobi1">Membaca Buku</label><br>
+            
+            <input type="checkbox" id="hobi2" name="hobi" value="Menulis Kode (Coding)">
+            <label for="hobi2">Menulis Kode (Coding)</label><br>
+            
+            <input type="checkbox" id="hobi3" name="hobi" value="Berolahraga">
+            <label for="hobi3">Berolahraga</label><br>
+            
+            <input type="checkbox" id="hobi4" name="hobi" value="Bermain Alat Musik">
+            <label for="hobi4">Bermain Alat Musik</label><br>
+            
+            <br>
+            <input type="submit" value="Kirim Hobi">
+        </fieldset>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

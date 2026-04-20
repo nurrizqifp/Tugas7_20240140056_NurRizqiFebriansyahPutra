@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tentang Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="btn-container">
+        <button><a href="index.html">Kembali ke Home</a></button>
+    </div>
+
+    <div class="box">
+        <h2>About Me</h2>
+        <p>Nur Rizqi FP 20240140056</p>
+    </div>
+
+    <form onsubmit="return submitAbout();">
+        <fieldset>
+            <legend>Kirim Pesan Untuk Saya</legend>
+            <p>
+                <label for="nama-about">Nama:</label><br>
+                <input type="text" id="nama-about" name="nama-about" required>
+            </p>
+            <p>
+                <label for="pesan-about">Pesan Anda:</label><br>
+                <textarea id="pesan-about" name="pesan-about" rows="4" required></textarea>
+            </p>
+            <input type="submit" value="Kirim Pesan">
+        </fieldset>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
